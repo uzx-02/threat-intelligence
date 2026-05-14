@@ -1,0 +1,21 @@
+report_id,type,indicator,status,confidence,first_seen,last_seen,notes
+CTI-2026-IG-001,domain,votily[.]icu,DEPRECATED,HIGH,2026-02-01,2026-02-05,Primary phishing infrastructure. Offline NXDOMAIN as of 2026-02-05.
+CTI-2026-IG-001,ip,76[.]76[.]21[.]21,DEPRECATED,HIGH,2026-02-01,2026-02-05,Vercel Anycast CDN IP. Shared infrastructure — block with caution.
+CTI-2026-IG-001,api-token,373cceb2d26abd,REVOKED,HIGH,2025-07-01,2026-02-07,IPinfo geolocation API token. Revoked 2026-02-07. Retain for historical correlation.
+CTI-2026-IG-001,telegram-id,7522435686,DEPRECATED,HIGH,2026-02-01,2026-02-07,Telegram Bot C2 channel. Abuse report submitted.
+CTI-2026-IG-001,file-sha256,5f5ee6cccae791f9cc3d34020422c5cb49dd9f20522e53e71955ce472aaf2f2e,ACTIVE REFERENCE,HIGH,2025-07-01,2026-02-07,Lure image SHA256. Pivot identified 68-domain cluster. Retain for detection.
+CTI-2026-IG-001,url,hxxps[://]i[.]ibb[.]co/7xGP4j5k/89c501adf4d6[.]jpg,ACTIVE,HIGH,2025-07-01,2026-02-07,ImgBB-hosted lure image. Still accessible at time of report closure.
+CTI-2026-IG-001,url-path,/api/vote-click,DEPRECATED,HIGH,2026-02-01,2026-02-05,Victim engagement tracking endpoint. Triggers Telegram C2 notification.
+CTI-2026-IG-001,url-path,/ig-password-retry,DEPRECATED,HIGH,2026-02-01,2026-02-05,Password retry deception redirect path.
+CTI-2026-IG-001,campaign-id,instagram-286679,DEPRECATED,HIGH,2026-02-01,2026-02-05,Campaign tracking identifier unique to votily[.]icu instance.
+CTI-2026-IG-001,og-title,THE PEOPLE'S PICK: FASHION BRAND,DEPRECATED,HIGH,2026-02-01,2026-02-05,Hardcoded Open Graph lure title used for DM preview card social engineering.
+CTI-2026-IG-001,fake-footer,© 2025 Meta,DEPRECATED,HIGH,2026-02-01,2026-02-05,Brand impersonation indicator present in page footer.
+CTI-2026-IG-001,meta-tag-pattern,"no-ai,no-scraping,noindex,nofollow,nocache",ACTIVE REFERENCE,HIGH,2025-07-01,2026-02-07,Anti-detection meta tag combination. Fingerprint for WIXXI TOOLS kit detection.
+CTI-2026-IG-001,domain,vote4me[.]sbs,DEPRECATED,MODERATE,2025-07-01,2026-01-01,Correlated infrastructure — pattern match (lure image hash + naming convention).
+CTI-2026-IG-001,domain,vot4us[.]sbs,DEPRECATED,MODERATE,2025-07-01,2026-01-01,Correlated infrastructure — pattern match (lure image hash + naming convention).
+CTI-2026-IG-001,domain,sslip[.]sbs,DEPRECATED,MODERATE,2025-07-01,2025-12-01,Correlated infrastructure — pattern match (lure image hash + naming convention).
+CTI-2026-IG-001,domain,pagently[.]icu,ACTIVE,MODERATE,2025-12-01,2026-02-07,Correlated infrastructure — active HTTP 200/404. Token presence unverified.
+CTI-2026-IG-001,domain,votag[.]xyz,ACTIVE,MODERATE,2025-11-01,2026-02-07,Correlated infrastructure — active HTTP 200/404. Token presence unverified.
+CTI-2026-IG-001,domain,tikvot[.]cfd,BLOCKED,MODERATE,2025-11-01,2026-02-07,Correlated infrastructure — returning HTTP 403.
+CTI-2026-IG-001,github-user,learnwithalex,ACTIVE REFERENCE,HIGH,2025-07-01,2026-02-06,GitHub account attributed to Alexander Paul (Nigeria). Repository vote-ig-new-testtt archived.
+CTI-2026-IG-001,domain-pattern,vote-ig-new-*,ACTIVE REFERENCE,MODERATE,2025-07-01,2026-02-07,URI naming convention across 68-domain cluster. Use for proactive hunting.
